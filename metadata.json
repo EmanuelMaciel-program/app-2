@@ -1,0 +1,6 @@
+{
+  "name": "AgendaPro AI",
+  "description": "Organizador pessoal e gerenciador de tarefas offline-first com calendário semanal, mensal e anual, etiquetas coloridas, favoritos e lembretes locais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
