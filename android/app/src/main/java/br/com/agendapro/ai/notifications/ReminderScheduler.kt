@@ -35,11 +35,11 @@ object ReminderScheduler {
                     "task_body" to (task.description.ifBlank { "Lembrete do AgendaPro AI" })
                 )
             )
-            .addTag("reminder_\${task.id}")
+            .addTag("reminder_${task.id}")
             .build()
 
         WorkManager.getInstance(context).enqueueUniqueWork(
-            "reminder_\${task.id}",
+            "reminder_${task.id}",
             ExistingWorkPolicy.REPLACE,
             request
         )

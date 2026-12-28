@@ -31,7 +31,7 @@ class TaskRepository(
         dao.upsert(
             original.copy(
                 id = UUID.randomUUID().toString(),
-                title = "\${original.title} (cópia)",
+                title = "${original.title} (cópia)",
                 isCompleted = false,
                 completedAt = null,
                 isTrashed = false,

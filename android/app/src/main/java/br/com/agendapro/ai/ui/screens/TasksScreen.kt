@@ -66,7 +66,7 @@ fun TaskCardItem(
                     append(sticker.label)
                     append(" · ")
                     append(task.category)
-                    if (!task.dueTime.isNullOrBlank()) append(" · \${task.dueTime}")
+                    if (!task.dueTime.isNullOrBlank()) append(" · ${task.dueTime}")
                 }
                 Text(meta, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }

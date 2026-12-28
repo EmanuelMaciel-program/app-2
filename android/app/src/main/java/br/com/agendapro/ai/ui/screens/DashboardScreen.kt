@@ -23,7 +23,7 @@ fun DashboardScreen(
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         item {
-            Text("Olá, \${uiState.profileName}", style = MaterialTheme.typography.headlineSmall)
+            Text("Olá, ${uiState.profileName}", style = MaterialTheme.typography.headlineSmall)
             Text(LocalDate.now().toString(), style = MaterialTheme.typography.bodySmall)
         }
         item {
@@ -31,13 +31,13 @@ fun DashboardScreen(
                 OutlinedCard(Modifier.weight(1f)) {
                     Column(Modifier.padding(14.dp)) {
                         Text("Pendentes", style = MaterialTheme.typography.labelMedium)
-                        Text("\${uiState.pendingCount}", style = MaterialTheme.typography.headlineMedium)
+                        Text("${uiState.pendingCount}", style = MaterialTheme.typography.headlineMedium)
                     }
                 }
                 OutlinedCard(Modifier.weight(1f)) {
                     Column(Modifier.padding(14.dp)) {
                         Text("Concluídas", style = MaterialTheme.typography.labelMedium)
-                        Text("\${uiState.completedCount}", style = MaterialTheme.typography.headlineMedium)
+                        Text("${uiState.completedCount}", style = MaterialTheme.typography.headlineMedium)
                     }
                 }
             }
