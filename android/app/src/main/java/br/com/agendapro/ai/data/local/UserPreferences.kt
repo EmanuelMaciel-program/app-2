@@ -13,7 +13,7 @@ private val Context.dataStore by preferencesDataStore(name = "agendapro_prefs")
 data class ProfileData(
     val name: String = "Usuário AgendaPro",
     val email: String = "usuario@agendapro.local",
-    val isDarkTheme: Boolean = false,
+    val isDarkTheme: Boolean = true,
     val notificationsEnabled: Boolean = true
 )
 
@@ -27,7 +27,7 @@ class UserPreferences(private val context: Context) {
         ProfileData(
             name = prefs[keyName] ?: "Usuário AgendaPro",
             email = prefs[keyEmail] ?: "usuario@agendapro.local",
-            isDarkTheme = prefs[keyDark] ?: false,
+            isDarkTheme = prefs[keyDark] ?: true,
             notificationsEnabled = prefs[keyNotif] ?: true
         )
     }
